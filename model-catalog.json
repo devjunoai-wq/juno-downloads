@@ -116,6 +116,82 @@
       ]
     },
     {
+      "id": "smollm3-3b",
+      "name": "SmolLM3 3B",
+      "category": "chat",
+      "engine": "llama.cpp",
+      "tier": "free",
+      "minRamMb": 8192,
+      "license": "apache-2.0",
+      "description": "Long-context 3B model, good all-rounder.",
+      "quantization": "Q4_K_M",
+      "files": [
+        {
+          "url": "https://huggingface.co/unsloth/SmolLM3-3B-GGUF/resolve/a7bc17204c8a326d6bd6e466e076959eddae2025/SmolLM3-3B-Q4_K_M.gguf",
+          "fileName": "smollm3-3b-q4km.gguf",
+          "bytes": 1915306528,
+          "sha256": "4de907d2d388a5508fb7cb443a06effe14cce3518b0a78d3bdd9e74d9edce989"
+        }
+      ]
+    },
+    {
+      "id": "lfm2-1.2b",
+      "name": "LFM2 1.2B",
+      "category": "chat",
+      "engine": "llama.cpp",
+      "tier": "free",
+      "minRamMb": 4096,
+      "license": "lfm1.0",
+      "description": "Fast on phones, short answers.",
+      "quantization": "Q4_K_M",
+      "files": [
+        {
+          "url": "https://huggingface.co/LiquidAI/LFM2-1.2B-GGUF/resolve/5399e76c648f4eb8c053feb1ab747277dea5bf8b/LFM2-1.2B-Q4_K_M.gguf",
+          "fileName": "lfm2-1.2b-q4km.gguf",
+          "bytes": 730893248,
+          "sha256": "55175400e3f509a9616227afeffd58d87e80b9f628a5d3d54ada884d85221fed"
+        }
+      ]
+    },
+    {
+      "id": "qwen3-4b-2507",
+      "name": "Qwen3 4B Instruct 2507",
+      "category": "chat",
+      "engine": "llama.cpp",
+      "tier": "pro",
+      "minRamMb": 8192,
+      "license": "apache-2.0",
+      "description": "Improved Qwen3 4B, better instruction following.",
+      "quantization": "Q4_K_M",
+      "files": [
+        {
+          "url": "https://huggingface.co/unsloth/Qwen3-4B-Instruct-2507-GGUF/resolve/a06e946bb6b655725eafa393f4a9745d460374c9/Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+          "fileName": "qwen3-4b-2507-q4km.gguf",
+          "bytes": 2497281120,
+          "sha256": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597"
+        }
+      ]
+    },
+    {
+      "id": "gemma-3-4b",
+      "name": "Gemma 3 4B",
+      "category": "chat",
+      "engine": "llama.cpp",
+      "tier": "pro",
+      "minRamMb": 8192,
+      "license": "gemma",
+      "description": "Strong multilingual chat.",
+      "quantization": "Q4_K_M",
+      "files": [
+        {
+          "url": "https://huggingface.co/ggml-org/gemma-3-4b-it-GGUF/resolve/d0976223747697cb51e056d85c532013931fe52e/gemma-3-4b-it-Q4_K_M.gguf",
+          "fileName": "gemma-3-4b-q4km.gguf",
+          "bytes": 2489757856,
+          "sha256": "882e8d2db44dc554fb0ea5077cb7e4bc49e7342a1f0da57901c0802ea21a0863"
+        }
+      ]
+    },
+    {
       "id": "phi-4-mini",
       "name": "Phi-4 mini",
       "category": "chat",
@@ -159,6 +235,54 @@
       ]
     },
     {
+      "id": "qwen2.5-vl-3b",
+      "name": "Qwen2.5-VL 3B",
+      "category": "vision",
+      "engine": "mtmd",
+      "tier": "pro",
+      "minRamMb": 8192,
+      "license": "qwen-research",
+      "description": "Strong image and document understanding.",
+      "files": [
+        {
+          "url": "https://huggingface.co/ggml-org/Qwen2.5-VL-3B-Instruct-GGUF/resolve/5037fcf163dd95d1e41d1974465f0898ed108ca2/Qwen2.5-VL-3B-Instruct-Q4_K_M.gguf",
+          "fileName": "qwen2.5-vl-3b-model.gguf",
+          "bytes": 1929901056,
+          "sha256": "d02fe9b69ad8cadbbd228e387667af66612c44bed29ffc8eb1e7caf9ac486c12"
+        },
+        {
+          "url": "https://huggingface.co/ggml-org/Qwen2.5-VL-3B-Instruct-GGUF/resolve/5037fcf163dd95d1e41d1974465f0898ed108ca2/mmproj-Qwen2.5-VL-3B-Instruct-Q8_0.gguf",
+          "fileName": "qwen2.5-vl-3b-mmproj.gguf",
+          "bytes": 844757728,
+          "sha256": "980c9b2f78c04e6cff93d277ada09e768394f112d75db3b4e9dea8a69f9fb904"
+        }
+      ]
+    },
+    {
+      "id": "gemma3-4b-vision",
+      "name": "Gemma 3 4B Vision",
+      "category": "vision",
+      "engine": "mtmd",
+      "tier": "pro",
+      "minRamMb": 8192,
+      "license": "gemma",
+      "description": "Detailed image questions.",
+      "files": [
+        {
+          "url": "https://huggingface.co/ggml-org/gemma-3-4b-it-GGUF/resolve/d0976223747697cb51e056d85c532013931fe52e/gemma-3-4b-it-Q4_K_M.gguf",
+          "fileName": "gemma3-4b-vision-model.gguf",
+          "bytes": 2489757856,
+          "sha256": "882e8d2db44dc554fb0ea5077cb7e4bc49e7342a1f0da57901c0802ea21a0863"
+        },
+        {
+          "url": "https://huggingface.co/ggml-org/gemma-3-4b-it-GGUF/resolve/d0976223747697cb51e056d85c532013931fe52e/mmproj-model-f16.gguf",
+          "fileName": "gemma3-4b-vision-mmproj.gguf",
+          "bytes": 851251104,
+          "sha256": "8c0fb064b019a6972856aaae2c7e4792858af3ca4561be2dbf649123ba6c40cb"
+        }
+      ]
+    },
+    {
       "id": "smolvlm2-2b",
       "name": "SmolVLM2 2.2B",
       "category": "vision",
@@ -179,6 +303,222 @@
           "fileName": "smolvlm2-2b-mmproj.gguf",
           "bytes": 592523200,
           "sha256": "ae07ea1facd07dd3230c4483b63e8cda96c6944ad2481f33d531f79e892dd024"
+        }
+      ]
+    },
+    {
+      "id": "ocr-eng",
+      "name": "English text",
+      "category": "ocr",
+      "engine": "tesseract",
+      "tier": "pro",
+      "minRamMb": 512,
+      "license": "apache-2.0",
+      "description": "Scan text data for English.",
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/4.1.0/eng.traineddata",
+          "fileName": "eng.traineddata",
+          "bytes": 4113088,
+          "sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2"
+        }
+      ]
+    },
+    {
+      "id": "ocr-urd",
+      "name": "Urdu text",
+      "category": "ocr",
+      "engine": "tesseract",
+      "tier": "pro",
+      "minRamMb": 512,
+      "license": "apache-2.0",
+      "description": "Scan text data for Urdu.",
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/4.1.0/urd.traineddata",
+          "fileName": "urd.traineddata",
+          "bytes": 1398718,
+          "sha256": "62e8250ce2a994106e313a82e26a516a39e2cf159d0ce3c5b5008387fd0d555f"
+        }
+      ]
+    },
+    {
+      "id": "ocr-ara",
+      "name": "Arabic text",
+      "category": "ocr",
+      "engine": "tesseract",
+      "tier": "pro",
+      "minRamMb": 512,
+      "license": "apache-2.0",
+      "description": "Scan text data for Arabic.",
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/4.1.0/ara.traineddata",
+          "fileName": "ara.traineddata",
+          "bytes": 1432056,
+          "sha256": "e3206d3dc87fd50c24a0fb9f01838615911d25168f4e64415244b67d2bb3e729"
+        }
+      ]
+    },
+    {
+      "id": "ocr-hin",
+      "name": "Hindi text",
+      "category": "ocr",
+      "engine": "tesseract",
+      "tier": "pro",
+      "minRamMb": 512,
+      "license": "apache-2.0",
+      "description": "Scan text data for Hindi.",
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/4.1.0/hin.traineddata",
+          "fileName": "hin.traineddata",
+          "bytes": 1122751,
+          "sha256": "4c73ffc59d497c186b19d1e90f5d721d678ea6b2e277b719bee4e2af12271825"
+        }
+      ]
+    },
+    {
+      "id": "ocr-fas",
+      "name": "Persian text",
+      "category": "ocr",
+      "engine": "tesseract",
+      "tier": "pro",
+      "minRamMb": 512,
+      "license": "apache-2.0",
+      "description": "Scan text data for Persian.",
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/4.1.0/fas.traineddata",
+          "fileName": "fas.traineddata",
+          "bytes": 431500,
+          "sha256": "db1c0a91208aff00d3cf1ed2c1d23f76419afd5f024688b4f71adc3f2ce4a505"
+        }
+      ]
+    },
+    {
+      "id": "ocr-ben",
+      "name": "Bengali text",
+      "category": "ocr",
+      "engine": "tesseract",
+      "tier": "pro",
+      "minRamMb": 512,
+      "license": "apache-2.0",
+      "description": "Scan text data for Bengali.",
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/4.1.0/ben.traineddata",
+          "fileName": "ben.traineddata",
+          "bytes": 855841,
+          "sha256": "31163084c279aaebd376216f0c3d5c17ad4b5fee8db49dae79c20000b5de5964"
+        }
+      ]
+    },
+    {
+      "id": "ocr-chi_sim",
+      "name": "Chinese (Simplified) text",
+      "category": "ocr",
+      "engine": "tesseract",
+      "tier": "pro",
+      "minRamMb": 512,
+      "license": "apache-2.0",
+      "description": "Scan text data for Chinese (Simplified).",
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/4.1.0/chi_sim.traineddata",
+          "fileName": "chi_sim.traineddata",
+          "bytes": 2469156,
+          "sha256": "a5fcb6f0db1e1d6d8522f39db4e848f05984669172e584e8d76b6b3141e1f730"
+        }
+      ]
+    },
+    {
+      "id": "ocr-fra",
+      "name": "French text",
+      "category": "ocr",
+      "engine": "tesseract",
+      "tier": "pro",
+      "minRamMb": 512,
+      "license": "apache-2.0",
+      "description": "Scan text data for French.",
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/4.1.0/fra.traineddata",
+          "fileName": "fra.traineddata",
+          "bytes": 1130365,
+          "sha256": "ced037562e8c80c13122dece28dd477d399af80911a28791a66a63ac1e3445ca"
+        }
+      ]
+    },
+    {
+      "id": "ocr-deu",
+      "name": "German text",
+      "category": "ocr",
+      "engine": "tesseract",
+      "tier": "pro",
+      "minRamMb": 512,
+      "license": "apache-2.0",
+      "description": "Scan text data for German.",
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/4.1.0/deu.traineddata",
+          "fileName": "deu.traineddata",
+          "bytes": 1525436,
+          "sha256": "19d219bbb6672c869d20a9636c6816a81eb9a71796cb93ebe0cb1530e2cdb22d"
+        }
+      ]
+    },
+    {
+      "id": "ocr-spa",
+      "name": "Spanish text",
+      "category": "ocr",
+      "engine": "tesseract",
+      "tier": "pro",
+      "minRamMb": 512,
+      "license": "apache-2.0",
+      "description": "Scan text data for Spanish.",
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/4.1.0/spa.traineddata",
+          "fileName": "spa.traineddata",
+          "bytes": 2294433,
+          "sha256": "6f2e04d02774a18f01bed44b1111f2cd7f3ba7ac9dc4373cd3f898a40ea6b464"
+        }
+      ]
+    },
+    {
+      "id": "ocr-tur",
+      "name": "Turkish text",
+      "category": "ocr",
+      "engine": "tesseract",
+      "tier": "pro",
+      "minRamMb": 512,
+      "license": "apache-2.0",
+      "description": "Scan text data for Turkish.",
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/4.1.0/tur.traineddata",
+          "fileName": "tur.traineddata",
+          "bytes": 4550554,
+          "sha256": "7393381111e1152420fc4092cb44eef4237580d21b92bf30d7d221aad192c6b7"
+        }
+      ]
+    },
+    {
+      "id": "ocr-rus",
+      "name": "Russian text",
+      "category": "ocr",
+      "engine": "tesseract",
+      "tier": "pro",
+      "minRamMb": 512,
+      "license": "apache-2.0",
+      "description": "Scan text data for Russian.",
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/4.1.0/rus.traineddata",
+          "fileName": "rus.traineddata",
+          "bytes": 3861738,
+          "sha256": "e16e5e036cce1d9ec2b00063cf8b54472625b9e14d893a169e2b0dedeb4df225"
         }
       ]
     }
