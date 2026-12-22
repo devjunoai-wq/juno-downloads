@@ -1,0 +1,46 @@
+{
+  "files": [
+    {
+      "path": "image_tools/migan_fp16.tflite",
+      "url": "https://github.com/devjunoai-wq/juno-downloads/releases/download/pro-v001/migan_fp16.tflite",
+      "bytes": 16312640,
+      "sha256": "ef53f8dca69e5ce29629441128322c4d9a0a527b2a043703e0ab497f2463c25f"
+    },
+    {
+      "path": "image_tools/realesr_general_x4v3.tflite",
+      "url": "https://github.com/devjunoai-wq/juno-downloads/releases/download/pro-v001/realesr_general_x4v3.tflite",
+      "bytes": 3549456,
+      "sha256": "6d597b46d812ada42bdde641ec6e78c0ef0b78ff5a825fcfd74b9a1b3bcbe9a4"
+    },
+    {
+      "path": "asr/whisper-base/base-encoder.int8.onnx",
+      "url": "https://github.com/devjunoai-wq/juno-downloads/releases/download/pro-v001/base-encoder.int8.onnx",
+      "bytes": 29120534,
+      "sha256": "0b8fb1304b6109976038efff5ace81720e00386f3ff6b54ee8c75291ca0a1e11"
+    },
+    {
+      "path": "asr/whisper-base/base-decoder.int8.onnx",
+      "url": "https://github.com/devjunoai-wq/juno-downloads/releases/download/pro-v001/base-decoder.int8.onnx",
+      "bytes": 130672026,
+      "sha256": "9759d217388a01b3a4c7c15533201067b48ae819c4daafc8624e64b9409dc02d"
+    },
+    {
+      "path": "asr/whisper-base/base-tokens.txt",
+      "url": "https://github.com/devjunoai-wq/juno-downloads/releases/download/pro-v001/base-tokens.txt",
+      "bytes": 816730,
+      "sha256": "b34b360dbb493e781e479794586d661700670d65564001f23024971d1f2fa126"
+    },
+    {
+      "path": "asr/whisper-base/silero_vad.onnx",
+      "url": "https://github.com/devjunoai-wq/juno-downloads/releases/download/pro-v001/silero_vad.onnx",
+      "bytes": 643854,
+      "sha256": "9e2449e1087496d8d4caba907f23e0bd3f78d91fa552479bb9c23ac09cbb1fd6"
+    },
+    {
+      "path": "tts/voice.zip",
+      "url": "https://github.com/devjunoai-wq/juno-downloads/releases/download/pro-v001/voice.zip",
+      "bytes": 152652667,
+      "sha256": "c3386a0eceb17343fea94949461ee250a3e6aae5bc46fc2fa31f2fd73763c12c"
+    }
+  ]
+}
