@@ -1,0 +1,109 @@
+{
+  "files": [
+    {
+      "path": "image_tools/migan_fp16.tflite",
+      "url": "https://github.com/devjunoai-wq/juno-downloads/releases/download/pro-v001/migan_fp16.tflite",
+      "bytes": 16312640,
+      "sha256": "ef53f8dca69e5ce29629441128322c4d9a0a527b2a043703e0ab497f2463c25f"
+    },
+    {
+      "path": "image_tools/realesr_general_x4v3.tflite",
+      "url": "https://github.com/devjunoai-wq/juno-downloads/releases/download/pro-v001/realesr_general_x4v3.tflite",
+      "bytes": 3549456,
+      "sha256": "6d597b46d812ada42bdde641ec6e78c0ef0b78ff5a825fcfd74b9a1b3bcbe9a4"
+    },
+    {
+      "path": "asr/whisper-small/silero_vad.onnx",
+      "url": "https://github.com/devjunoai-wq/juno-downloads/releases/download/pro-v001/silero_vad.onnx",
+      "bytes": 643854,
+      "sha256": "9e2449e1087496d8d4caba907f23e0bd3f78d91fa552479bb9c23ac09cbb1fd6"
+    },
+    {
+      "path": "tts/voice-zh.zip",
+      "url": "https://github.com/devjunoai-wq/juno-downloads/releases/download/pro-v001/voice-zh.zip",
+      "bytes": 126435959,
+      "sha256": "571c8cfcd6f15ba43093390548c425ded4ce739c9c1e6ddaa2891e77a0a86d9c",
+      "languages": [
+        "zh"
+      ]
+    },
+    {
+      "path": "tts/voice-es.zip",
+      "url": "https://github.com/devjunoai-wq/juno-downloads/releases/download/pro-v001/voice-es.zip",
+      "bytes": 172937350,
+      "sha256": "aa2ca57b0b9a0e44db0d68a6c2e1fbae93a81a331fc3e0925f079d415bc999c4",
+      "languages": [
+        "es"
+      ]
+    },
+    {
+      "path": "tts/voice-hi.zip",
+      "url": "https://github.com/devjunoai-wq/juno-downloads/releases/download/pro-v001/voice-hi.zip",
+      "bytes": 125906847,
+      "sha256": "8614ae3aa8209da4e8a8168172762478b25fa8faef8fdded02317ea3448c5e81",
+      "languages": [
+        "hi"
+      ]
+    },
+    {
+      "path": "tts/voice-ru.zip",
+      "url": "https://github.com/devjunoai-wq/juno-downloads/releases/download/pro-v001/voice-ru.zip",
+      "bytes": 125774732,
+      "sha256": "3bab6ec859a3e62836a32f49f151f76e77596236c31995e8de5e2463c708fab6",
+      "languages": [
+        "ru"
+      ]
+    },
+    {
+      "path": "tts/voice-multi.zip",
+      "url": "https://github.com/devjunoai-wq/juno-downloads/releases/download/pro-v001/voice-multi.zip",
+      "bytes": 124040383,
+      "sha256": "b510bee0a6f9fd7109f0a751b80ee8f6da0453fd6c367fb6774e5af5ac09e52e",
+      "languages": [
+        "ar",
+        "id",
+        "ko",
+        "ja"
+      ]
+    },
+    {
+      "path": "asr/whisper-small/small-decoder.int8.onnx",
+      "url": "https://github.com/devjunoai-wq/juno-downloads/releases/download/pro-v001/small-decoder.int8.onnx",
+      "bytes": 262226114,
+      "sha256": "acad50b5c782696e91b55914cc5ab4f756f1532f76e22aa6fc615f39fb69a8ee",
+      "languages": []
+    },
+    {
+      "path": "asr/whisper-small/small-tokens.txt",
+      "url": "https://github.com/devjunoai-wq/juno-downloads/releases/download/pro-v001/small-tokens.txt",
+      "bytes": 816730,
+      "sha256": "b34b360dbb493e781e479794586d661700670d65564001f23024971d1f2fa126",
+      "languages": []
+    },
+    {
+      "path": "asr/whisper-small/small-encoder.int8.onnx",
+      "url": "https://github.com/devjunoai-wq/juno-downloads/releases/download/pro-v001/small-encoder.int8.onnx",
+      "bytes": 112442483,
+      "sha256": "4cbe7b22fa9026b843b60a68640c747de05bafb1a11b57edc0e66c232d9f33a9",
+      "languages": []
+    },
+    {
+      "path": "tts/voice-en.zip",
+      "url": "https://github.com/devjunoai-wq/juno-downloads/releases/download/pro-v001/voice-en.zip",
+      "bytes": 55320281,
+      "sha256": "15e3d0209703bee83d9ee5476b788d2b3ab58de7a950646acefe33242489f38a",
+      "languages": [
+        "en"
+      ]
+    },
+    {
+      "path": "tts/voice-ur.zip",
+      "url": "https://github.com/devjunoai-wq/juno-downloads/releases/download/pro-v001/voice-ur.zip",
+      "bytes": 145110789,
+      "sha256": "cb621fbefb786882f3e78b3f24f2f2cf41e4b40f1d7493b7b68300b489e369af",
+      "languages": [
+        "ur"
+      ]
+    }
+  ]
+}
